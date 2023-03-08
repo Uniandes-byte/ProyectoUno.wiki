@@ -1,6 +1,3 @@
-# Tabla de contenido 
-[[_TOC_]]
-
 # Integrantes 
 |Integrante|Código|Correo|Rol|
 |----|----|----|----|
