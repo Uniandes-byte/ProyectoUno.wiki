@@ -7,7 +7,7 @@
 
 Para el proyecto se decidió que no se tenía un líder de datos, este se manejará entre los integrantes del grupo. 
 
-# Resúmenes Reuniones
+# Actas de Reunión
 ## Lanzamiento y Planeación 
 ## Ideación
 ## Seguimiento 
@@ -15,6 +15,8 @@ Para el proyecto se decidió que no se tenía un líder de datos, este se maneja
 
 # Video 
 Link del video:
+
+# Documento
 
 
 
