@@ -9,14 +9,14 @@
 Para el proyecto se decidió que no se tenía un líder de datos, este se manejará entre los integrantes del grupo. 
 
 # Actas de Reunión
-## Lanzamiento y Planeación [10 de Marzo]
+## Lanzamiento y Planeación [13 de Marzo]
 En la primera reunión se definieron las fechas de las reuniones que se iban a tener a lo largo del desarrollo de la primera etapa junto con los entregables. Se dejó como tarea para cada integrante revisar las librerías y el procesamiento que se debía aplicar a los datos, esta información se compatiría con los demás integrantes por medio de whatsapp y teams el lunes 12 de Marzo. 
 ## Ideación [27 de Marzo]
 Se tuvo una reunión corta en la cual cada uno presentó los avances con los algoritmos seleccionados, en esta se encontró que muchos de los que se tenían planteados no subían más de 0.8 por lo cual la tarea que quedó fue intentar mejorar alguno de los algoritmos que cada integrante realizó y seleccionar el que tuviese un mejor score, este sería el que se colocaría en el documento. 
 ## Seguimiento [31 de Marzo]
 La reunión de seguimiento se realizó después de la reunión con la persona externa, en la que se recibió una retroalimentación de cómo se podrían colocar los resultados para que fueran claros para el negocio y respondiera la problemática. También se cambió el objetivo ya que con los datos obtenidos no se podría encontrar esta información, cambiando el enfoque a reconocer las palabras y seguir con el evaluar si la longitud de texto tiene alguna influencia. 
 
-## Finalización [1 de Marzo]
+## Finalización [2 de Abril]
 En la reunión de finalización del análisis de texto para la materia de Business Intelligence, se presentaron los resultados obtenidos después de la revisión y análisis de los datos recopilados. Se revisaron los siguientes puntos:
 - Los resultados en términos de métricas y tiempo .
 - Los resultados en términos de palabras más importantes y usadas en la review que arrojaba cada algoritmo.
