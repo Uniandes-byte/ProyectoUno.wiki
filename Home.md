@@ -28,7 +28,7 @@ En la reunión de finalización del análisis de texto para la materia de Busine
 
 
 # Video 
-Link del video:
+[Link del video](https://youtu.be/iddL7zvVgcw)
 
 # Documento
 
