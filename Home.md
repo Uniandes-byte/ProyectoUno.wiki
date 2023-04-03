@@ -34,9 +34,9 @@ Link del video:
 
 
 # Puntos
-Omar: 
-Julian:
-Alejandra:
+Omar: 33.3
+Julian:33.3
+Alejandra:33.4
 
 # Puntos de mejora para la siguiente entrega
 -Identificar sustantivos que puedan dar información extra sobre la clasificacion de peliculas por ejemplo mirar si la palabra accion o romance esta asociado con reviews positivas o negativas lo que podria servir para identificar que tipo de generos suelen ser criticados mas exigentemente.
