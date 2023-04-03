@@ -16,7 +16,15 @@ Se tuvo una reunión corta en la cual cada uno presentó los avances con los alg
 ## Seguimiento [31 de Marzo]
 La reunión de seguimiento se realizó después de la reunión con la persona externa, en la que se recibió una retroalimentación de cómo se podrían colocar los resultados para que fueran claros para el negocio y respondiera la problemática. También se cambió el objetivo ya que con los datos obtenidos no se podría encontrar esta información, cambiando el enfoque a reconocer las palabras y seguir con el evaluar si la longitud de texto tiene alguna influencia. 
 
-## Finalización 
+## Finalización [1 de Marzo]
+En la reunión de finalización del análisis de texto para la materia de Business Intelligence, se presentaron los resultados obtenidos después de la revisión y análisis de los datos recopilados. Se revisaron los siguientes puntos:
+- Los resultados en términos de métricas y tiempo .
+- Los resultados en términos de palabras más importantes y usadas en la review que arrojaba cada algoritmo.
+- Análisis de correlación de clasificación del conteo de palabras en las reviews.
+- Presentación de conclusiones finales en el informe.
+- Entrega y elaboración del video de presentacion BN
+- Aspectos y compromisos a mejorar para la entrega 2.
+
 
 
 # Video 
