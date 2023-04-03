@@ -24,6 +24,8 @@ Link del video:
 
 # Documento
 
+[Link del documento](https://github.com/Uniandes-byte/ProyectoUno/blob/main/Proyecto_Parte_1.pdf)
+
 # Retos enfrentados en el proyecto
 - En el preprocesamiento con la lematización debido al porcentaje que se asegura para realizarla se afectó el procesamiento de los datos junto con su transformación. 
 - El identificar el modelo adecuado y que tuviese el máximo score.
