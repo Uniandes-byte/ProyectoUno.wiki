@@ -9,6 +9,8 @@
 Se decidió que el rol de ngeniero de software responsable del diseño de la aplicación y resultados se realizaría entre todos los integrantes del grupo. 
 
 # Reuniones y Actas
-## Lanzamiento y planeación 
-## Seguimiento
+## Lanzamiento y planeación [11 de Abril]
+Se distribuyeron las tareas y los roles según el manejo de las temáticas que tiene cada integrante. Además se realizó una planeación de las reuniones, junto con las tareas que se debían realizar por integrante. 
+## Seguimiento [15 de Abril]
+Cada integrante mostró sus adelantos y los problemas que tenía en la implementación. Al final de la reunión se terminó el pipeline con el preprocesamiento de los datos y las transformaciones necesarias para utilizarlo dentro del modelo. El pipeline de la red neuronal ya se había realizado en la anterior entrega por lo cual en esta se generó el archivo para la API. 
 ## Finalización
