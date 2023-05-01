@@ -28,7 +28,7 @@ Se mostró la página funcionando y se comprobó que en consola para el programa
 - Se debieron realizar cambios en el código debido a que al inicio el resultado se duplicaba, pero ya después de arreglado, funcionó correctamente. 
 
 # Puntos 
-- Omar: 
-- Julian:
-- Alejandra: 
+- Omar: 33.3
+- Julian: 33.4
+- Alejandra: 33.3
 
