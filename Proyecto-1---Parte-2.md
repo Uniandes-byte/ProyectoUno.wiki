@@ -17,7 +17,8 @@ Cada integrante mostró sus adelantos y los problemas que tenía en la implement
 Se mostró la página funcionando y se comprobó que en consola para el programador se tuviese el log con cada uno de los pasos. Además, se repartieron las tareas con respecto al video y lo que faltaba del documento. 
 
 # Video
-()
+[Link video](https://www.youtube.com/watch?v=cYtDsWUbAWc)
+
 # Documento 
 [Link documento](https://github.com/Uniandes-byte/ProyectoUno/blob/main/Parte%202/Proyecto_Parte_2.pdf)
 
